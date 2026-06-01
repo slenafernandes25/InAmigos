@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InAmigos Foundation - Creating Positive Social Impact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="InAmigos Foundation Logo" class="logo-img">
+                <span class="logo-text">InAmigos Foundation</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#impact" class="nav-link">Impact</a></li>
+                <li><a href="#volunteer" class="nav-link">Volunteer</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slideshow -->
+    <section id="home" class="hero">
+        <!-- Slideshow Container -->
+        <div class="slideshow-container">
+            <!-- Slide 1: Seva -->
+            <div class="slide fade" style="display: block;">
+                <img src="seva.jpg" alt="Seva">
+            </div>
+
+            <!-- Slide 2: Prakriti -->
+            <div class="slide fade">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80" alt="Prakriti">
+                <div class="slide-content">
+                    <h3 class="slide-title">Prakriti</h3>
+                    <p class="slide-tagline">Plant for a Better Tomorrow</p>
+                </div>
+            </div>
+
+            <!-- Slide 3: BachpanShala -->
+            <div class="slide fade">
+                <img src="bachpanshala.jpg" alt="BachpanShala">
+            </div>
+
+            <!-- Slide 4: Udaan -->
+            <div class="slide fade">
+                <img src="udaan.jpg" alt="Udaan">
+            </div>
+
+            <!-- Slide 5: Jeev -->
+            <div class="slide fade">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=1200&q=80" alt="Jeev">
+                <div class="slide-content">
+                    <h3 class="slide-title">Jeev</h3>
+                    <p class="slide-tagline">Empowering Lives, Spreading Compassion</p>
+                </div>
+            </div>
+
+            <!-- Slide Navigation Dots -->
+            <div class="slide-dots">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+                <span class="dot" onclick="currentSlide(5)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About InAmigos Foundation</h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who We Are</h3>
+                    <p>
+                        InAmigos Foundation is a Section 8 registered non-profit organization founded on September 23, 2020, 
+                        by Mr. Govind Shukla (Founder & CEO). Based in Chhattisgarh, we are dedicated to creating positive social change 
+                        across India through innovative and sustainable community development initiatives. We hold 80G & 12A certifications, 
+                        CSR-1 registration, NITI Aayog registration, and IAF ISO 9001:2015 certification.
+                    </p>
+                    
+                    <div class="mission-vision">
+                        <div class="mv-box">
+                            <h4><i class="fas fa-bullseye"></i> Our Mission</h4>
+                            <p>To empower communities through education, support vulnerable populations, and 
+                            promote sustainable development for a better future.</p>
+                        </div>
+                        <div class="mv-box">
+                            <h4><i class="fas fa-eye"></i> Our Vision</h4>
+                            <p>A society where every individual has equal opportunities to thrive, learn, and 
+                            contribute to a sustainable and compassionate world.</p>
+                        </div>
+                    </div>
+
+                    <div class="core-values">
+                        <h4>Core Values</h4>
+                        <ul class="values-list">
+                            <li><span class="value-icon">✓</span> <strong>Compassion:</strong> We care for every individual</li>
+                            <li><span class="value-icon">✓</span> <strong>Integrity:</strong> We operate with transparency and honesty</li>
+                            <li><span class="value-icon">✓</span> <strong>Empowerment:</strong> We enable people to reach their potential</li>
+                            <li><span class="value-icon">✓</span> <strong>Sustainability:</strong> We create lasting positive impact</li>
+                            <li><span class="value-icon">✓</span> <strong>Inclusivity:</strong> We embrace diversity and equal opportunity</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="50000">0</h3>
+                        <p class="stat-label">Beneficiaries</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="200">0</h3>
+                        <p class="stat-label">Volunteers</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="28">0</h3>
+                        <p class="stat-label">States Covered</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="6">0</h3>
+                        <p class="stat-label">Causes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Our Ongoing Projects</h2>
+            <p class="section-subtitle">Transforming lives through targeted initiatives</p>
+
+            <div class="projects-grid">
+                <!-- Project 1: BachpanShala -->
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="bachpanshala.jpg" alt="BachpanShala Education Initiative">
+                        <span class="project-tag">Education</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>BachpanShala</h3>
+                        <p class="card-description">
+                            Providing educational support, digital literacy, and quality learning opportunities 
+                            for underprivileged children to build a brighter future.
+                        </p>
+                        <div class="card-impact">
+                            <span><i class="fas fa-user-graduate"></i> 1000+ Students</span>
+                            <span><i class="fas fa-map-marker-alt"></i> 15 Schools</span>
+                        </div>
+                        <button class="btn btn-learn-more">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Project 2: Udaan -->
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="udaan.jpg" alt="Udaan Women Empowerment">
+                        <span class="project-tag">Women Empowerment</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Udaan</h3>
+                        <p class="card-description">
+                            Empowering women through awareness programs, leadership training, skill development, 
+                            and community engagement for economic independence.
+                        </p>
+                        <div class="card-impact">
+                            <span><i class="fas fa-woman"></i> 800+ Women</span>
+                            <span><i class="fas fa-graduation-cap"></i> 20+ Skills</span>
+                        </div>
+                        <button class="btn btn-learn-more">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Project 3: Prakriti -->
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500&h=300&fit=crop" alt="Prakriti Environmental Sustainability">
+                        <span class="project-tag">Environment</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Prakriti</h3>
+                        <p class="card-description">
+                            Promoting environmental sustainability through tree plantation drives, waste management, 
+                            and eco-awareness campaigns for a greener planet.
+                        </p>
+                        <div class="card-impact">
+                            <span><i class="fas fa-tree"></i> 50K+ Trees</span>
+                            <span><i class="fas fa-leaf"></i> Clean Environment</span>
+                        </div>
+                        <button class="btn btn-learn-more">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Project 4: Jeev -->
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500&h=300&fit=crop" alt="Jeev Animal Welfare">
+                        <span class="project-tag">Animal Welfare</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Jeev</h3>
+                        <p class="card-description">
+                            Supporting animal welfare initiatives and spreading awareness about compassionate care, 
+                            protection, and humane treatment of all animals.
+                        </p>
+                        <div class="card-impact">
+                            <span><i class="fas fa-paw"></i> 100+ Animals</span>
+                            <span><i class="fas fa-heart"></i> Care Centers</span>
+                        </div>
+                        <button class="btn btn-learn-more">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Project 5: Seva -->
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="seva.jpg" alt="Seva Community Support">
+                        <span class="project-tag">Community Support</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Seva</h3>
+                        <p class="card-description">
+                            Distributing food, clothing, medical aid, and essential resources to underprivileged 
+                            communities with immediate humanitarian assistance and long-term support.
+                        </p>
+                        <div class="card-impact">
+                            <span><i class="fas fa-hand-holding-heart"></i> 3000+ Families</span>
+                            <span><i class="fas fa-utensils"></i> Food Distribution</span>
+                        </div>
+                        <button class="btn btn-learn-more">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Project 6: Vikas -->
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=300&fit=crop" alt="Vikas Skill Development">
+                        <span class="project-tag">Skill Development</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Vikas</h3>
+                        <p class="card-description">
+                            Enhancing employability through comprehensive skill development programs, vocational training, 
+                            and career guidance for youth and underprivileged communities.
+                        </p>
+                        <div class="card-impact">
+                            <span><i class="fas fa-briefcase"></i> Employment Focus</span>
+                            <span><i class="fas fa-code"></i> Skill Training</span>
+                        </div>
+                        <button class="btn btn-learn-more">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Impact Section -->
+    <section id="impact" class="impact-section">
+        <div class="container">
+            <h2 class="section-title">Social Impact & Change</h2>
+            <p class="section-subtitle">Making a real difference in communities across India</p>
+
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Education Access</h3>
+                    <p>Providing quality education and digital literacy to ensure every child can build a better future 
+                    and participate in society.</p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-female"></i>
+                    </div>
+                    <h3>Women Empowerment</h3>
+                    <p>Creating opportunities for women to develop skills, achieve economic independence, and become 
+                    community leaders.</p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Environmental Care</h3>
+                    <p>Protecting our planet through sustainable practices, tree plantation, and promoting environmental 
+                    awareness.</p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <h3>Animal Welfare</h3>
+                    <p>Ensuring compassionate treatment of animals and building a society that values all living beings 
+                    equally.</p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Community Support</h3>
+                    <p>Providing immediate assistance and long-term support to vulnerable communities during crises 
+                    and beyond.</p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Health & Wellness</h3>
+                    <p>Promoting health awareness and providing medical support to underserved populations for better 
+                    quality of life.</p>
+                </div>
+            </div>
+
+            <div class="impact-highlight">
+                <h3>Our Track Record</h3>
+                <p>
+                    Through our comprehensive initiatives, InAmigos Foundation has positively impacted thousands of lives 
+                    across India. We focus on creating sustainable solutions that address root causes of poverty, 
+                    inequality, and environmental degradation. Every project is designed with long-term community development 
+                    in mind, ensuring lasting positive change.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Section -->
+    <section id="volunteer" class="volunteer-section">
+        <div class="container">
+            <h2 class="section-title">Why Volunteer With Us?</h2>
+            <p class="section-subtitle">Be the change you want to see in the world</p>
+
+            <div class="volunteer-content">
+                <div class="volunteer-benefits">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4>Make Real Impact</h4>
+                        <p>Directly contribute to positive change in the lives of thousands of people across India.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Build Community</h4>
+                        <p>Connect with like-minded individuals and become part of a passionate, caring community.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4>Learn & Grow</h4>
+                        <p>Develop new skills, gain experience, and grow personally through meaningful volunteer work.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h4>Earn Recognition</h4>
+                        <p>Receive certificates, recognition, and be part of our official volunteer network.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h4>Find Purpose</h4>
+                        <p>Discover meaning and fulfillment through service and making a difference in your community.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>Expand Networks</h4>
+                        <p>Connect with NGOs, professionals, and community leaders across the country.</p>
+                    </div>
+                </div>
+
+                <div class="volunteer-cta">
+                    <h3>Ready to Make a Difference?</h3>
+                    <p>Join thousands of volunteers who are creating positive change across India.</p>
+                    <a href="#contact" class="btn btn-primary btn-large">Start Volunteering Today</a>
+                </div>
+
+                <div class="support-info">
+                    <h3>Support Us in Other Ways</h3>
+                    <div class="support-options">
+                        <div class="support-box">
+                            <i class="fas fa-heart"></i>
+                            <h4>Make a Donation</h4>
+                            <p>Your financial contribution helps us scale our impact and reach more communities.</p>
+                            <a href="https://inamigosfoundation.org.in/" target="_blank" class="btn btn-secondary btn-small">Donate Now</a>
+                        </div>
+                        <div class="support-box">
+                            <i class="fas fa-share-alt"></i>
+                            <h4>Share Our Mission</h4>
+                            <p>Spread awareness about our work through social media and inspire others to join.</p>
+                            <a href="#contact" class="btn btn-secondary btn-small">Share</a>
+                        </div>
+                        <div class="support-box">
+                            <i class="fas fa-handshake"></i>
+                            <h4>Corporate Partnership</h4>
+                            <p>Partner with InAmigos Foundation for CSR initiatives and employee volunteer programs.</p>
+                            <a href="#contact" class="btn btn-secondary btn-small">Partner With Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">We'd love to hear from you</p>
+
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm" class="form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <span class="form-error" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                            <span class="form-error" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Phone Number (Optional)">
+                            <span class="form-error" id="phoneError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <select id="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="volunteer">Volunteer Inquiry</option>
+                                <option value="donation">Donation Inquiry</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="form-error" id="subjectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                            <span class="form-error" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                        <p class="form-success" id="formSuccess"></p>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location</h4>
+                        <p>Ward No. 5, Gram Post, Sipat Ujwal Nagar<br>Bilaspur, Chhattisgarh 495555<br>India</p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h4>Contact</h4>
+                        <p>
+                            <a href="tel:+916267309902">+91 626 730 9902</a><br>
+                            <a href="mailto:inamigosfoundation@gmail.com">inamigosfoundation@gmail.com</a><br>
+                            <a href="mailto:support@inamigosfoundation.org.in">support@inamigosfoundation.org.in</a>
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-hashtag"></i>
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/InAmigosFoundation" target="_blank" title="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.instagram.com/inamigosfoundation" target="_blank" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.twitter.com/InAmigos" target="_blank" title="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/company/inamigosfoundation" target="_blank" title="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://www.youtube.com/channel/InAmigosFoundation" target="_blank" title="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-hashtag"></i>
+                        <h4>Trending Hashtags</h4>
+                        <p>
+                            <span class="hashtag">#InAmigos</span>
+                            <span class="hashtag">#InAmigosFoundation</span>
+                            <span class="hashtag">#SocialImpact</span>
+                            <span class="hashtag">#Volunteering</span>
+                            <span class="hashtag">#CommunityDevelopment</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to our newsletter to get updates on our initiatives and volunteer opportunities</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+            <p class="newsletter-success" id="newsletterSuccess"></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>InAmigos Foundation</h4>
+                    <p>Creating positive social impact through education, empowerment, and sustainability.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/InAmigosFoundation" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/inamigosfoundation" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.twitter.com/InAmigos" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/inamigosfoundation" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#impact">Impact</a></li>
+                        <li><a href="#volunteer">Volunteer</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Projects</h4>
+                    <ul>
+                        <li><a href="#projects">BachpanShala</a></li>
+                        <li><a href="#projects">Udaan</a></li>
+                        <li><a href="#projects">Prakriti</a></li>
+                        <li><a href="#projects">Jeev</a></li>
+                        <li><a href="#projects">Seva</a></li>
+                        <li><a href="#projects">Vikas</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#volunteer">Volunteer</a></li>
+                        <li><a href="https://inamigosfoundation.org.in/" target="_blank">Donate</a></li>
+                        <li><a href="#contact">Partnership</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 InAmigos Foundation | Empowering Lives, Spreading Compassion</p>
+                <p>
+                    <a href="#home">Home</a> | 
+                    <a href="#about">About</a> | 
+                    <a href="#contact">Contact</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
